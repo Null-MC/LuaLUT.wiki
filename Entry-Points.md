@@ -1,6 +1,6 @@
 Lua scripts may be executed either with raw _pixel_ coordinates, or normalized _texel_ coordinates.
 
-### ProcessPixel
+## ProcessPixel
 Processes each pixel in the image by providing the raw integer pixel coordinates.
 
 ```lua
@@ -9,7 +9,7 @@ function processTexel(x, y)
 end
 ```
 
-### ProcessTexel
+## ProcessTexel
 Processes each pixel in the image by providing the normalized floating-point texel coordinates. Note that these texel coordinates include a half-pixel offset pre-applied.
 
 ```lua
